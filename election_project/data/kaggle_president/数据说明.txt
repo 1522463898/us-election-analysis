@@ -1,0 +1,4 @@
+这 3 个 CSV 是用官方县级公开数据重建的同结构版本（列名与 Kaggle 数据集
+trump-presidential-election-and-political-analysis 一致）。
+从 Kaggle 下载原始文件后，把 01/02/03 三个 CSV 放进本文件夹覆盖同名文件，
+kaggle_president_analysis.py 会自动识别并优先使用你放入的数据。

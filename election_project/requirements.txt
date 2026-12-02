@@ -1,0 +1,7 @@
+# 本项目实测通过的环境：Windows 11 + Python 3.14.6
+# 实测版本：pandas 3.1.1 / numpy 2.5.5 / matplotlib 3.11.2 / openpyxl 3.1.5
+# 代码同时兼容 pandas 2.x 与 matplotlib 3.10+，Python 3.10 ~ 3.14 均可运行
+pandas>=2.3
+numpy>=2.0
+matplotlib>=3.10
+openpyxl>=3.1
